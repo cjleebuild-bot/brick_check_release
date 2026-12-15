@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.1",
-  "minVersion": "1.0.1",
+  "latestVersion": "1.0.2",
+  "minVersion": "1.0.2",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": ""
+  "message": "브릭 수량을 브릭/제외/주문 탭에 나눠 담을 수 있고, 피규어 부품은 자동으로 제외됩니다."
 }
