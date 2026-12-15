@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.2",
-  "minVersion": "1.0.2",
+  "latestVersion": "1.0.4",
+  "minVersion": "1.0.4",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "브릭 수량을 브릭/제외/주문 탭에 나눠 담을 수 있고, 피규어 부품은 자동으로 제외됩니다."
+  "message": "피규어 브릭 자동 제외가 없어지고, 세트 순서 바꾸기(꾹 눌러 끌기), 상단 세트추가 버튼, 브릭 리스트의 세트 상세정보 버튼, 수량 창 +/- 버튼이 추가되었습니다."
 }
