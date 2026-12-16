@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.8",
-  "minVersion": "1.0.8",
+  "latestVersion": "1.0.10",
+  "minVersion": "1.0.10",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "앱 이름이 Brick Check 로 바뀌었습니다. 다크 모드, 나의 브릭, 재고확인, 구글 로그인 서버 백업이 추가되었습니다."
+  "message": "로그인/로그아웃이 설정 맨 위로 옮겨졌습니다. 화면 아랫부분이 잘리던 문제를 고쳤습니다."
 }
