@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.5",
-  "minVersion": "1.0.5",
+  "latestVersion": "1.0.8",
+  "minVersion": "1.0.8",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "이제 Rebrickable API 키 없이도 세트를 검색하고 추가할 수 있습니다. 한 번 조회된 세트는 더 빠르게 불러옵니다."
+  "message": "앱 이름이 Brick Check 로 바뀌었습니다. 다크 모드, 나의 브릭, 재고확인, 구글 로그인 서버 백업이 추가되었습니다."
 }
