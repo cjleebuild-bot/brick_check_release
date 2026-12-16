@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.10",
-  "minVersion": "1.0.10",
+  "latestVersion": "1.0.11",
+  "minVersion": "1.0.11",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "로그인/로그아웃이 설정 맨 위로 옮겨졌습니다. 화면 아랫부분이 잘리던 문제를 고쳤습니다."
+  "message": "브릭 목록의 필터 줄이 간결해지고 재고확인 버튼이 옮겨졌습니다. 박스·설명서 정보만 있어도 메모 표시가 나타납니다."
 }
