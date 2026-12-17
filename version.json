@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.14",
-  "minVersion": "1.0.14",
+  "latestVersion": "1.0.16",
+  "minVersion": "1.0.16",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "나의 세트 수 표시, 로그인할 때 자동 백업·불러오기, 세트 정보의 박스·설명서 상태 표시가 추가되었습니다."
+  "message": "나의 세트 목록에 세트 번호 필터와 인포 버튼이 생겼고, 세트 정보에서 판매글(당근·번개장터용)을 만들어 복사·공유할 수 있어요. 업데이트 후 이용해 주세요."
 }
