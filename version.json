@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.13",
-  "minVersion": "1.0.13",
+  "latestVersion": "1.0.14",
+  "minVersion": "1.0.14",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "세트 정보에 나의 체크 현황이 추가되고, 재고확인 팝업이 보기 쉽게 바뀌었습니다."
+  "message": "나의 세트 수 표시, 로그인할 때 자동 백업·불러오기, 세트 정보의 박스·설명서 상태 표시가 추가되었습니다."
 }
