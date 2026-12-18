@@ -3,12 +3,13 @@
 레고 브릭 체크 앱(안드로이드)의 배포용 저장소입니다. 소스 코드는 없습니다.
 
 - **설치 파일**: [최신 버전 다운로드](https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk)
-- `version.json`: 앱이 시작할 때 읽는 버전 정보
+- 앱(1.0.23 이상)은 시작할 때 이 저장소의 **최신 릴리스**를 확인한다. 따로 버전 파일을 올리지 않는다.
+- `version.json`: 1.0.22 이하 앱이 읽던 예전 버전 정보 (1.0.23 배포 때 마지막으로 갱신하고 이후로는 두기만 한다)
 
 ## 새 버전 배포 순서
-1. 새 APK 를 Releases 에 올린다. 태그는 `v1.0.2` 처럼, **파일 이름은 항상 `brick_check.apk`**.
-2. `version.json` 의 `latestVersion` 을 새 버전으로 바꾼다.
-3. 강제 업데이트하려면 `minVersion` 도 같은 값으로 바꾼다. (현재 버전 < minVersion 이면 "업데이트 / 종료")
-4. `message` 에 바뀐 내용을 적으면 업데이트 안내 창에 보인다.
+1. Releases 에 새 릴리스를 만든다. 태그는 `v1.0.23` 처럼 `v` + 버전.
+2. APK 를 첨부한다. **파일 이름은 항상 `brick_check.apk`**.
+3. 릴리스 설명에 바뀐 내용을 적는다. 업데이트 안내 창에 그대로 보인다.
+4. 발행(Publish)하면 끝. 앱이 태그 버전을 설치된 버전과 비교해, 더 높으면 업데이트를 안내한다(필수).
 
-Releases 를 먼저 올리고 `version.json` 을 나중에 바꿔야, 사용자가 받을 파일이 없는 상황이 생기지 않는다.
+임시저장(Draft)이나 사전 릴리스(Pre-release)는 "최신 릴리스"로 치지 않으므로 앱에 안내되지 않는다.
