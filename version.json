@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.21",
-  "minVersion": "1.0.21",
+  "latestVersion": "1.0.22",
+  "minVersion": "1.0.22",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "새 인트로 화면이 생겼고, 로그아웃할 때 서버에 먼저 안전하게 저장한 뒤 로그아웃하도록 개선했어요. 업데이트 후 이용해 주세요."
+  "message": "세트 정보 창에 앱 표시가 추가되었고, 세트 정보 조회가 더 안정적으로 개선되었어요. 업데이트 후 이용해 주세요."
 }
