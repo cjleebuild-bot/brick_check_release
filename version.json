@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.22",
-  "minVersion": "1.0.22",
+  "latestVersion": "1.0.23",
+  "minVersion": "1.0.23",
   "apkUrl": "https://github.com/cjleebuild-bot/brick_check_release/releases/latest/download/brick_check.apk",
-  "message": "세트 정보 창에 앱 표시가 추가되었고, 세트 정보 조회가 더 안정적으로 개선되었어요. 업데이트 후 이용해 주세요."
+  "message": "앱 정보 화면을 정리하고, 뒤로가기로 앱을 종료할 때 확인 창이 뜨도록 했어요. 인트로 화면 위치도 다듬었어요. 업데이트 후 이용해 주세요."
 }
